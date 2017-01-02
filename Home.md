@@ -13,7 +13,7 @@ Welcome to the Retro-AutoSet wiki!
 7. git clone https://github.com/ccs21/Retro-AutoSet.git
 8. cd Retro-AutoSet
 9. chmod 755 fonts.sh
-10. sudo ./fonts.sh
+10. sudo ./Fonts.sh
 11. 폰트 설치된 후 자동으로 재부팅
 12. 재부팅 후 데스크톱으로 이동
 13. 터미널 실행
